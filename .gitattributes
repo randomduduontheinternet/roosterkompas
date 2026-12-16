@@ -1,0 +1,3 @@
+# Workflow- en shellbestanden moeten LF gebruiken; CRLF breekt bash op macOS.
+.github/workflows/*.yml text eol=lf
+*.sh text eol=lf
