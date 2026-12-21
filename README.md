@@ -81,8 +81,8 @@ Meer over gegevensverwerking lees je in [PRIVACY.md](./PRIVACY.md).
 ## Lokaal starten
 
 ```bash
-git clone https://github.com/JOUW-GEBRUIKERSNAAM/<repo-naam>.git
-cd <repo-naam>
+git clone https://github.com/randomduduontheinternet/roosterkompas.git
+cd roosterkompas
 npm ci
 npm start
 ```
